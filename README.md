@@ -3,6 +3,7 @@
 I build small, self-contained tools that keep working after the service behind them shuts down — no accounts, no servers, no telemetry.
 
 **Things I've made** (all MIT licensed, all single-file where possible):
+- **[SIGNAL LUTs — 19 measured film looks](https://gem3match-dev.github.io/signal-luts/)** — plus a [free browser previewer](https://gem3match-dev.github.io/signal-luts/try/) where you drop your own photo and 19 grades are applied on the spot, no upload and no account. Every look was checked for two things a 3D cube view hides: whether it shifts a 50% neutral grey, and where it clips. My first version clipped 22% of the frame at full strength while the cube looked perfectly smooth; replacing the hard clip at 1.0 with an exponential roll-off got that to zero.
 
 - **[PE Inspector](https://gem3matchdev.itch.io/pe-doctor-pro)** — one window that tells you what a Windows executable is made of: sections, imports, exports, strings, signature, hardening flags, version info. The part that earns its place: it measures decodable instruction coverage alongside entropy, because **entropy cannot move under XOR**. Measured on version.dll's .text section (12,288 bytes):
 
